@@ -1,0 +1,16 @@
+# Copy to config.toml and edit.
+
+# Local path of the Paperpile folder, as synced by Google Drive for Desktop.
+paperpile_dir = "~/Google Drive/My Drive/Paperpile/All Papers"
+
+# Folder on the reMarkable that receives PDFs, and where annotated copies are read from.
+remarkable_dir = "/Paperpile"
+
+# Annotated PDFs are written here. Never the Paperpile folder, so originals stay untouched.
+annotated_dir = "~/Google Drive/My Drive/Paperpile/Annotated"
+
+# Path to the rmapi binary (ddvk fork).
+rmapi = "rmapi"
+
+# Where to remember what was already uploaded/pulled.
+state_file = "~/.local/state/pp2rm/state.json"
