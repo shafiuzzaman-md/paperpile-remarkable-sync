@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.venv/
+config.toml
+state.json
+*.pdf
+.rmapi*
